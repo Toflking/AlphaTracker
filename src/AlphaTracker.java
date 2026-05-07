@@ -20,7 +20,7 @@ public class AlphaTracker {
     private static final String WEBHOOK_URL = requireConfig("WEBHOOK_URL");
     private static final String ROLE_ID = requireConfig("ROLE_ID");
 
-    private static int lastMaxPlayers = 99;
+    private static int lastMaxPlayers = -1;
 
     public static void main(String[] args) {
         ScheduledExecutorService scheduler = Executors.newScheduledThreadPool(1);
@@ -80,7 +80,7 @@ public class AlphaTracker {
                 ? "\"content\": \"<@&%s>\",".formatted(ROLE_ID)
                 : "";
 
-        String json = """
+        return """
                 {
                   %s
                   "embeds": [
@@ -92,7 +92,6 @@ public class AlphaTracker {
                   ]
                 }
                 """.formatted(contentString, maxPlayers);
-        return json;
     }
 
     private static String requireConfig(String key) {
