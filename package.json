@@ -1,0 +1,30 @@
+{
+  "name": "alphatracker",
+  "version": "1.0.0",
+  "description": "regularily checks hypixel alpha for changes in player count",
+  "homepage": "https://github.com/Toflking/AlphaTracker#readme",
+  "bugs": {
+    "url": "https://github.com/Toflking/AlphaTracker/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Toflking/AlphaTracker.git"
+  },
+  "license": "MIT",
+  "author": "Toflking",
+  "type": "module",
+  "main": "alpha-tracker.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "run": "npm run build && node --env-file=.env dist/alpha-tracker.js"
+  },
+  "dependencies": {
+    "minecraftstatuspinger": "^1.2.2",
+    "node-cron": "^4.6.0",
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}

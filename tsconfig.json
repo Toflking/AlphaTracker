@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "rootDir": "./",
+    "outDir": "./dist",
+    "alwaysStrict": true,
+    "esModuleInterop": true,
+    "noImplicitReturns": true,
+    "types": ["node"]
+  },
+  "include": ["alpha-tracker.ts"]
+}
